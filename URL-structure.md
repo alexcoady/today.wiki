@@ -1,0 +1,4 @@
+- `/` - Home page "Was today a good day?"
+- `/account` - User's account page
+- `/history` - User's history
+- `/logged-out` - User has logged out, no need to show "Was today a good day?" question
